@@ -1,0 +1,1 @@
+Reads JSON lines and writes cursorline settings as TSV. NO_COLOR prevents visual status output.
